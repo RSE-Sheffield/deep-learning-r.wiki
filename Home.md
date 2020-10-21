@@ -15,3 +15,8 @@ Welcome to the deep-learning-r wiki!
 
 - A reproducible Deep Learning Pipeline
 - A Deep Learning Workflow on JADE
+
+
+### Course Infrastructure
+
+- Google Collab Vs Rstudio Cloud
